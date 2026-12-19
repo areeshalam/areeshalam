@@ -1,28 +1,20 @@
 <div align="center">
-  <img alt="Areesh's Avatar" src="https://avatars.githubusercontent.com/u/148607236?v=4" style="max-width:100%;height:200px;border-radius:12px" />
+  <img alt="Areesh's Avatar" src="https://avatars.githubusercontent.com/u/148607236?v=4" height="200" />
 </div>
 
 # Hey, I'm **Areesh** 👋
 
-### **Full-Stack Software Engineer · Node.js · React · AWS**
+### **Software Engineer · Node.js · React · AWS**
 
-Self-taught. I design, deploy and run real systems, watch them fail, then rebuild them.
+I build whole products: web and mobile apps, the APIs behind them and the cloud they run on. Self-taught since 2021.
 
+[![Portfolio](https://img.shields.io/badge/-Portfolio-F08A4B?style=for-the-badge&logo=githubpages&logoColor=white)](https://areeshalam.github.io)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/areeshalam21)
+[![Medium](https://img.shields.io/badge/-Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/code-sense)
 [![YouTube](https://img.shields.io/badge/-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@wereform)
-[![Medium](https://img.shields.io/badge/-Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/wereform)
-[![X/Twitter](https://img.shields.io/badge/-X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/areeshalam21)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:areeshpersonal5@gmail.com)
-
-📍 Sydney, Australia. Open to software engineering roles in the city or hybrid.
-
----
-
-## 👨‍💻 About me
-
-I build whole products from the database to the deploy. Since 2021 I have taught myself JavaScript, Node.js, React and AWS by shipping real projects, not by following tutorials. My two main projects are BEGENONE, a video social network, and Neurotec, an AI study planner. Both were deployed and used, and both are on hold while I look for my next role.
-
-I work under **WereformCorp**, the organisation that holds most of my code: [github.com/WereformCorp](https://github.com/WereformCorp)
+[![npm](https://img.shields.io/badge/-npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~areeshalam)
+[![X](https://img.shields.io/badge/-X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/areeshalam21)
+[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:areeshalam2@gmail.com)
 
 ---
 
@@ -30,36 +22,40 @@ I work under **WereformCorp**, the organisation that holds most of my code: [git
 
 ### 🎬 BEGENONE: video social network
 
-A platform for positive content and creator subscriptions: channels, video uploads, short text posts ("Wires"), search, and paid subscriptions.
+Channels, video uploads, short text posts ("Wires"), search and paid creator subscriptions.
 
 | | |
 |---|---|
-| **Scale** | 150,000+ lines of JavaScript and TypeScript across web, mobile and backend, mostly written by me. Built with a team of three: me, a frontend developer and a backend developer. |
-| **Backend** | Node.js and Express microservices (auth, user, channel, video, wire, subscription, search, AWS gateway) with MongoDB |
-| **Web** | React microfrontends: a shell app plus standalone mini apps for channel, video, wires and settings |
-| **Mobile** | React Native and Expo for iOS and Android (private repo) |
-| **Cloud** | Docker, ECS Fargate behind an Application Load Balancer, S3 and CloudFront, GitHub Actions |
-| **Video upload** | S3 multipart upload with presigned URLs, so large files go straight from the browser to S3 |
-| **Payments** | Stripe checkout and signature-verified webhooks that update subscriptions and billing history |
+| **Scale** | 150,000+ lines of JavaScript and TypeScript across web, mobile and backend, mostly mine. Built by me and two other developers. |
+| **Backend** | 8 Node.js and Express microservices (auth, user, channel, video, wire, subscription, search, AWS gateway) on MongoDB |
+| **Web** | React microfrontends: a shell app plus mini apps for channel, video, wires and settings |
+| **Mobile** | React Native and Expo for iOS and Android, built on 6 packages I published to npm |
+| **Cloud** | Docker, ECS Fargate behind an Application Load Balancer, S3, CloudFront, GitHub Actions |
+| **Uploads** | S3 multipart upload with presigned URLs, so large videos go straight from the browser to S3 |
+| **Payments** | Stripe checkout with signature-verified webhooks that update subscriptions and billing history |
 | **Auth** | JWT with refresh token rotation and role-based access control |
-| **Status** | Ran live with real users. On hold. |
+| **Status** | Ran live with real users. Paused. |
+
+[Case study →](https://areeshalam.github.io/#begenone)
 
 ### 🧠 Neurotec: AI study planner
 
-Students upload course material (PDF, DOCX, XLSX or TXT) and get a structured study plan broken into sessions, plus flashcards, multiple choice questions, Q&A and diagrams. A semester planner turns course outlines into a multi-month plan. Validated with an 86-response student survey. Early beta, live at [neurotec.io](https://neurotec.io).
+Upload course material (PDF, DOCX, XLSX or TXT) and get a study plan broken into sessions, with flashcards, quizzes and diagrams. It tests you before you move on. Shaped by an 86-response student survey. Live in beta at [neurotec.io](https://neurotec.io).
 
 **Stack:** Next.js, TypeScript, MongoDB Atlas, OpenAI, Stripe, Docker, AWS Lightsail. Private repo.
 
-I found a privilege escalation bug in my own API in June 2026, fixed it and wrote a formal incident report.
+Found a privilege escalation bug in my own API, fixed it and wrote a formal incident report.
+
+[Case study →](https://areeshalam.github.io/#neurotec)
 
 <details>
 <summary><strong>Earlier work</strong></summary>
 
 <br>
 
-**RotFalken (E-Commerce Developer, remote, Germany):** hybrid WordPress backend with React storefront components and automated order and inventory flows. *WordPress · React · Node.js · Figma*
+**RotFalken (e-commerce, remote, Germany):** hybrid WordPress backend with React storefront components and automated order and inventory flows. *WordPress · React · Node.js · Figma*
 
-**Global Vaddo (WordPress Site Manager, nonprofit):** charity platform with a WordPress backend, a statically optimised Next.js frontend and a redesigned mobile-friendly UX. *WordPress · Next.js · Figma*
+**Global Vaddo (nonprofit):** charity platform with a WordPress backend, a statically optimised Next.js frontend and a redesigned mobile-friendly UX. *WordPress · Next.js · Figma*
 
 </details>
 
@@ -67,32 +63,32 @@ I found a privilege escalation bug in my own API in June 2026, fixed it and wrot
 
 ## 📂 Code you can read
 
-All of these are public in [WereformCorp](https://github.com/WereformCorp).
+Most of my code lives in [WereformCorp](https://github.com/WereformCorp).
 
 | Repo | What it shows |
 |---|---|
-| [architectural-diagrams](https://github.com/WereformCorp/architectural-diagrams) | How the whole BEGENONE system fits together: auth, permissions, uploads, microservice requests, dev and production flows |
+| [architectural-diagrams](https://github.com/WereformCorp/architectural-diagrams) | How the whole BEGENONE system fits together: auth, permissions, uploads, requests, dev and production flows |
 | [begenone_subscription](https://github.com/WereformCorp/begenone_subscription) | Stripe checkout and webhooks microservice |
-| [begenone_aws](https://github.com/WereformCorp/begenone_aws) | S3 multipart upload gateway service |
+| [begenone_aws](https://github.com/WereformCorp/begenone_aws) | S3 multipart upload gateway |
 | [begenone_auth](https://github.com/WereformCorp/begenone_auth) | Authentication microservice |
 | [shell](https://github.com/WereformCorp/shell) | The microfrontend host app |
-| [api-test-kit](https://github.com/WereformCorp/api-test-kit) | Reusable Jest and Mongoose integration tests for CRUD and data integrity |
-| [BEGENONE-monolith-legacy](https://github.com/WereformCorp/BEGENONE-monolith-legacy) | The first version of BEGENONE (Pug, Node.js, MongoDB) before the move to microservices |
-| [tech-assist](https://github.com/areeshalam/tech-assist) | A record of technical help I have given in developer communities |
+| [api-test-kit](https://github.com/WereformCorp/api-test-kit) | Reusable Jest and Mongoose integration tests |
+| [BEGENONE-monolith-legacy](https://github.com/WereformCorp/BEGENONE-monolith-legacy) | The first version (Pug, Node.js, MongoDB) before the move to microservices |
+| [tech-assist](https://github.com/areeshalam/tech-assist) | Technical help I've given in developer communities |
 
 <details>
-<summary><strong>BEGENONE npm packages (used by the mobile app)</strong></summary>
+<summary><strong>BEGENONE npm packages</strong></summary>
 
 <br>
 
-Published as packages and shared across the mobile app. Public, no longer maintained.
+Shared across the mobile app. All on [npm](https://www.npmjs.com/~areeshalam).
 
-- [begenone-pkgm-wire](https://github.com/WereformCorp/begenone-pkgm-wire) (Wires)
-- [begenone-pkgm-channel](https://github.com/WereformCorp/begenone-pkgm-channel) (channels)
-- [begenone-pkgm-api](https://github.com/WereformCorp/begenone-pkgm-api) (API clients)
-- [begenone-pkgm-video](https://github.com/WereformCorp/begenone-pkgm-video) (video)
-- [begenone-pkgm-settings](https://github.com/WereformCorp/begenone-pkgm-settings) (settings)
-- [begenone-pkgm-shared](https://github.com/WereformCorp/begenone-pkgm-shared) (shared utilities)
+- [begenone-pkgm-api](https://github.com/WereformCorp/begenone-pkgm-api) (API client)
+- [begenone-pkgm-video](https://github.com/WereformCorp/begenone-pkgm-video) (video UI)
+- [begenone-pkgm-channel](https://github.com/WereformCorp/begenone-pkgm-channel) (channel UI)
+- [begenone-pkgm-wire](https://github.com/WereformCorp/begenone-pkgm-wire) (Wires UI)
+- [begenone-pkgm-settings](https://github.com/WereformCorp/begenone-pkgm-settings) (settings UI)
+- [begenone-pkgm-shared](https://github.com/WereformCorp/begenone-pkgm-shared) (shared UI)
 
 </details>
 
@@ -100,7 +96,7 @@ Published as packages and shared across the mobile app. Public, no longer mainta
 
 ## ⚙️ Tech stack
 
-**What I have used in real projects**
+**Used in real projects**
 
 ![JavaScript](https://skillicons.dev/icons?i=js)
 ![TypeScript](https://skillicons.dev/icons?i=ts)
@@ -119,63 +115,36 @@ Published as packages and shared across the mobile app. Public, no longer mainta
 
 Also React Native, Expo, Stripe, WordPress, Figma.
 
-**Learned through courses, not yet used in production:** Python, SQL and PostgreSQL, C, Kubernetes basics, Tailwind, Sass.
+**From courses, not yet used in production:** Python, SQL and PostgreSQL, C, Kubernetes basics, Tailwind, Sass.
 
-**Design and video:**
+**Security:** Splunk, Wireshark, pfSense, Linux, Nmap, from the TAFE Cyber Security diploma and Google Cybersecurity courses.
+
+**Design and video**
+
 ![Photoshop](https://skillicons.dev/icons?i=ps)
 ![Illustrator](https://skillicons.dev/icons?i=ai)
 ![Premiere Pro](https://skillicons.dev/icons?i=pr)
 ![After Effects](https://skillicons.dev/icons?i=ae)
 ![Blender](https://skillicons.dev/icons?i=blender)
 
-Plus DaVinci Resolve. I edited the BEGENONE documentary on my [YouTube channel](https://www.youtube.com/@wereform) myself.
+Plus DaVinci Resolve. I edited the BEGENONE launch video myself.
 
 ---
 
-## 🎓 Education and training
+## 🎓 Education
 
-- **TAFE NSW:** Diploma of Information Technology (Cyber Security and Advanced Networking), in progress
+- **TAFE NSW:** Diploma of Information Technology (Cyber Security and Advanced Networking), 2026, result pending
 - **TAFE NSW:** Diploma of Leadership and Management, in progress
-- **Zero To Mastery Academy:** AI, Machine Learning and Data Science, 2025 to 2026
-- **Academind:** Full-Stack and Mobile Development (React Native, TypeScript, Docker, CI/CD), 2024 to 2025
-- **365 Careers:** Agile and Scrum, 2025
 - **Blacktown Boys High School:** HSC, 2024
 
-<details>
-<summary><strong>📜 Course certificates</strong></summary>
-
-<br>
-
-These are course completion certificates, not AWS exam certifications.
-
-| Course | Instructor | Issued | Certificate |
-|---|---|---|---|
-| Software Architecture & Design of Modern Large Scale Systems | Michael Pogrebinsky | Aug 2025 | [View](https://udemy.com/certificate/UC-4cb5ad74-df62-42e8-bc91-db113b229259) |
-| Ultimate AWS Certified Developer Associate (DVA-C02), exam prep course | Stephane Maarek | Oct 2024 | [View](https://udemy.com/certificate/UC-81a7e1ea-050e-4659-8911-b746b30101e5) |
-| Docker & Kubernetes: The Practical Guide | Maximilian Schwarzmüller | Nov 2024 | [View](https://udemy.com/certificate/UC-40d9898a-c705-42ac-8a29-97e50fecb618) |
-| The Complete C Programming Bootcamp | Byte Garage | 2026 | [View](https://www.udemy.com/certificate/UC-a50dc3d9-8eac-41e7-b1ac-9d343c57cce8/) |
-| Node.js, Express, MongoDB & More | Jonas Schmedtmann | Dec 2023 | [View](https://udemy.com/certificate/UC-cd7ba2be-cf7f-4425-823f-3484384290c7) |
-| The Ultimate React Course 2024 | Jonas Schmedtmann | Feb 2025 | [View](https://udemy.com/certificate/UC-a085bc96-3865-4628-88a5-acebbcaa0b4f) |
-| JavaScript Unit Testing: The Practical Guide | Maximilian Schwarzmüller | Sep 2025 | [View](https://udemy.com/certificate/UC-3d56ebea-278a-4891-95ed-f0f69ce40535) |
-| GitHub Actions: The Complete Guide | Maximilian Schwarzmüller | Nov 2024 | [View](https://udemy.com/certificate/UC-3bddcf8e-fad7-464f-a3fd-d06e470b8312) |
-| AWS Certified Cloud Practitioner (CLF-C02), exam prep course | Stephane Maarek | Jul 2024 | [View](https://udemy.com/certificate/UC-e8842da6-4b91-4096-9253-123a953a0c67) |
-| Agile & Scrum Project Management | 365 Careers | Aug 2025 | [View](https://udemy.com/certificate/UC-932dd636-6a08-45f5-92da-7fb41ebb84b2) |
-| Project Management: Beginner to PROject Manager | 365 Careers | Aug 2025 | [View](https://udemy.com/certificate/UC-d1428d3b-22eb-44b6-8357-2f4e8a17509e) |
-| From Developer to Team Lead | Oren Abbou | Aug 2025 | [View](https://udemy.com/certificate/UC-5d2ccd3d-37cc-4d7b-9082-61bddb25a329) |
-| Leading Hybrid and Remote Teams | Lahcen Bouya | Aug 2025 | [View](https://udemy.com/certificate/UC-1da44b2a-ee39-4d93-b090-cadd6f57141e) |
-| Leading Remote or Virtual Teams | Lawrence M. Miller | Aug 2025 | [View](https://udemy.com/certificate/UC-a71e0316-bb86-442e-92c7-3253acb93223) |
-| The Complete JavaScript Course 2022 | Jonas Schmedtmann | Jul 2022 | [View](https://udemy.com/certificate/UC-12e51fb2-6d34-460e-aded-21df7108c14b) |
-| Advanced CSS and SASS | Jonas Schmedtmann | Nov 2021 | [View](https://udemy.com/certificate/UC-6c17ec1a-6fb1-488a-a029-353994216ba7) |
-| Build Responsive Real-World Websites with HTML and CSS | Jonas Schmedtmann | Sep 2021 | [View](https://udemy.com/certificate/UC-c9eb7355-a72a-4aab-9547-6c77e5db7e77) |
-
-</details>
+Plus 31 course certificates (604+ hours) from Udemy and Coursera. They're course completions, not exam certifications. [See them all →](https://areeshalam.github.io/#certificates)
 
 ---
 
 ## ✍️ Articles I wrote
 
 <details>
-<summary><strong>📚 Expand the article list</strong></summary>
+<summary><strong>📚 20 articles on Medium</strong></summary>
 
 <br>
 
@@ -219,11 +188,10 @@ These are course completion certificates, not AWS exam certifications.
 
 ## 🧭 How I work
 
-- **Start with the problem.** I define what needs solving and the trade-offs before I write code.
+- **Start with the problem.** Define what needs solving and the trade-offs before writing code.
 - **Build for change.** Readable, testable, modular code beats clever code.
-- **Ship early, fix with real feedback.** I deploy, watch what breaks, and iterate.
-- **Make systems visible.** Logs, diagrams and documentation are part of the product.
-- **Keep secrets out of code.** Credentials live in environment variables and CI secrets, never in the repo.
+- **Ship early.** Deploy, watch what breaks, fix it with real feedback.
+- **Make systems visible.** Logs, diagrams and docs are part of the product.
 
 ---
 
@@ -236,4 +204,4 @@ These are course completion certificates, not AWS exam certifications.
 
 ---
 
-<p align="center">Made with focus, shipped with intent. Areesh</p>
+<p align="center">More at <a href="https://areeshalam.github.io">areeshalam.github.io</a></p>
